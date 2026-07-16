@@ -1,0 +1,6 @@
+{
+  "name": "Contrata Comidas",
+  "description": "Aplicación móvil web para controlar, registrar y calcular gastos acumulados de comida por día y mes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
